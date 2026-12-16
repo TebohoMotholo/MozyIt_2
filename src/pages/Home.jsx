@@ -28,8 +28,8 @@ export default function Home() {
         <h1>From CVs to&nbsp;CCTV</h1>
         <div className="hero-side">
           <p>
-            Mozy IT looks after computers, networks and websites for businesses and schools, and helps people in
-            Phuthaditjhaba with CVs, applications and computer skills.
+            Mozy IT looks after computers, networks, websites and AI tools for businesses and schools, and helps people in
+            Phuthaditjhaba with CVs, applications, computer skills and AI.
           </p>
           <a href={whatsappLink()} target="_blank" rel="noreferrer" className="button">WhatsApp us</a>
         </div>

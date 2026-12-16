@@ -54,6 +54,20 @@ export const businessServices = [
     items: ['Works on phones and computers', 'Custom or WordPress sites', 'Domain and hosting setup'],
   },
   {
+    id: 'ai-tools',
+    title: 'AI tools and training',
+    topic: 'AI tools or training',
+    text: 'We help your team choose an AI tool, set it up and learn to use it for everyday work. Training covers what to keep private and how to check the answers.',
+    items: ['ChatGPT, Copilot, Gemini or Claude setup', 'Training for office staff', 'Training for teachers', 'Using AI safely with private information'],
+  },
+  {
+    id: 'ai-automation',
+    title: 'Chatbots and automation',
+    topic: 'a chatbot or automation',
+    text: 'We build assistants that answer common customer questions, and automate the jobs that your staff repeat every week.',
+    items: ['WhatsApp and website chatbots', 'Reports and email', 'Data capture', 'Automatic alerts'],
+  },
+  {
     id: 'equipment',
     title: 'Computers and equipment',
     topic: 'buying equipment',
@@ -106,6 +120,13 @@ export const communityServices = [
     items: ['Typing and Microsoft Word', 'Email and the internet', 'Staying safe online'],
   },
   {
+    id: 'ai-lessons',
+    title: 'AI lessons',
+    topic: 'AI lessons',
+    text: 'Learn to use AI on your phone or computer, even if you have never tried it. We show you how to ask good questions and how to spot wrong answers.',
+    items: ['AI for beginners', 'Job seekers: better CVs and interview practice', 'Students: studying with AI without cheating'],
+  },
+  {
     id: 'social-media',
     title: 'Social media and posters',
     topic: 'social media or a poster',
@@ -118,17 +139,17 @@ export const pages = {
   '/': {
     title: 'Mozy IT | IT support, websites, CCTV and CVs in Phuthaditjhaba',
     description:
-      'Computer repairs, networks, CCTV and websites for businesses and schools, plus CVs, typing, online applications and computer lessons. Based in Phuthaditjhaba, Free State.',
+      'Computer repairs, networks, CCTV, websites and AI for businesses and schools, plus CVs, applications, computer and AI lessons. Based in Phuthaditjhaba, Free State.',
   },
   '/services': {
     title: 'IT services for businesses and schools | Mozy IT',
     description:
-      'IT support, remote help, networks and Wi-Fi, CCTV, websites, equipment and IT audits for businesses and schools around Phuthaditjhaba.',
+      'IT support, remote help, networks and Wi-Fi, CCTV, websites, AI tools, chatbots, equipment and IT audits for businesses and schools around Phuthaditjhaba.',
   },
   '/community': {
     title: 'CVs, typing, applications and computer lessons | Mozy IT',
     description:
-      'Help with CVs, cover letters, online applications, typing, printing, computer lessons and social media in Phuthaditjhaba.',
+      'Help with CVs, cover letters, online applications, typing, printing, computer and AI lessons, and social media in Phuthaditjhaba.',
   },
   '/about': {
     title: 'About Mozy IT | Phuthaditjhaba, Free State',
